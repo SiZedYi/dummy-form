@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dummy Form Filler</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <h1>Dummy Form Filler</h1>
+        <p id="status">Ready to fill the current page.</p>
+      </header>
+
+      <section class="options" aria-label="Fill options">
+        <label>
+          <input id="overwrite" type="checkbox">
+          Replace existing values
+        </label>
+        <label>
+          <input id="visibleOnly" type="checkbox" checked>
+          Visible fields only
+        </label>
+      </section>
+
+      <div class="actions">
+        <button id="fillButton" type="button">Fill forms</button>
+        <button id="clearButton" class="secondary" type="button">Clear forms</button>
+      </div>
+
+      <p class="hint">Works on inputs, textareas, selects, radios, checkboxes, and common contenteditable fields.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

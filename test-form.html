@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dummy Form Filler Test</title>
+    <style>
+      body {
+        max-width: 760px;
+        margin: 32px auto;
+        padding: 0 20px;
+        font-family: Arial, sans-serif;
+        color: #17202a;
+      }
+
+      form {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      label {
+        display: grid;
+        gap: 6px;
+        font-weight: 700;
+      }
+
+      input,
+      select,
+      textarea {
+        min-height: 36px;
+        padding: 8px;
+        border: 1px solid #b8c2cf;
+        border-radius: 6px;
+        font: inherit;
+      }
+
+      textarea,
+      .wide {
+        grid-column: 1 / -1;
+      }
+
+      fieldset {
+        border: 1px solid #b8c2cf;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Dummy Form Filler Test</h1>
+    <form>
+      <label>First name <input name="first_name" autocomplete="given-name"></label>
+      <label>Last name <input name="last_name" autocomplete="family-name"></label>
+      <label>Email <input name="email" type="email"></label>
+      <label>Phone <input name="phone" type="tel"></label>
+      <label>Company <input name="company"></label>
+      <label>Website <input name="website" type="url"></label>
+      <label>Street address <input name="address"></label>
+      <label>City <input name="city"></label>
+      <label>State <input name="state"></label>
+      <label>ZIP code <input name="zip"></label>
+      <label>Start date <input name="start_date" type="date"></label>
+      <label>Guests <input name="guests" type="number" min="1" max="12"></label>
+      <label>Favorite color <input name="color" type="color"></label>
+      <label>
+        Country
+        <select name="country">
+          <option value="">Select a country</option>
+          <option>United States</option>
+          <option>Canada</option>
+          <option>Australia</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Plan</legend>
+        <label><input type="radio" name="plan" value="basic"> Basic</label>
+        <label><input type="radio" name="plan" value="pro"> Pro</label>
+      </fieldset>
+      <fieldset>
+        <legend>Preferences</legend>
+        <label><input type="checkbox" name="newsletter"> Newsletter</label>
+        <label><input type="checkbox" name="terms"> Accept terms</label>
+      </fieldset>
+      <label class="wide">Message <textarea name="message"></textarea></label>
+    </form>
+  </body>
+</html>
